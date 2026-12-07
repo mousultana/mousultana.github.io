@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nigar (Mou) Sultana | Applied Mathematics &amp; Statistical Learning</title>
+  <style>
+    :root {
+      --primary: #1e3a5f;
+      --accent: #861f41;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, #102542 100%);
+      color: #ffffff;
+      padding: 3.5rem 1.5rem 2.75rem;
+      text-align: center;
+    }
+
+    .profile-photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid rgba(255, 255, 255, 0.9);
+      margin-bottom: 1rem;
+      background-color: #334155;
+      display: inline-block;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.35rem;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: #cbd5e1;
+      max-width: 680px;
+      margin: 0 auto 1.25rem;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .contact-links a {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.12);
+      text-decoration: none;
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      transition: background 0.2s ease;
+    }
+
+    .contact-links a:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    nav {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 0.75rem 1rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin: 0 0.85rem;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      max-width: 920px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.85rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 1.35rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .item {
+      margin-bottom: 1.35rem;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #0f172a;
+    }
+
+    .item-date {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .item-meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 0.4rem;
+      font-style: italic;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+
+    .skill-box h3 {
+      font-size: 0.96rem;
+      color: var(--primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .skill-box p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 1.5rem 1rem 2.5rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.75rem;
+      }
+      nav a {
+        margin: 0 0.45rem;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Upload your photo to the repository as profile.jpg to display it automatically -->
+    <img src="profile.jpg" alt="Nigar (Mou) Sultana" class="profile-photo" onerror="this.style.display='none'" />
+    <h1>Nigar (Mou) Sultana</h1>
+    <p class="subtitle">
+      Applied Mathematics &bull; Computational Statistics &bull; Bayesian Inference &bull; Statistical Learning
+    </p>
+    <div class="contact-links">
+      <a href="mailto:nigar@vt.edu">nigar@vt.edu</a>
+      <a href="https://github.com/mousultana" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/mou-sultana-5b4851172" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="Nigar_Sultana_ODU_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#research-interests">Research Interests</a>
+    <a href="#projects">Research Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Technical Skills</a>
+  </nav>
+
+  <main>
+    <section id="research-interests">
+      <h2>Research Interests</h2>
+      <p>
+        My research interests lie at the intersection of applied mathematics, computational statistics, Bayesian methods, and statistical learning. I am particularly interested in developing mathematical and statistical models for complex data, with an emphasis on Bayesian inference, regularization, missing-data problems, and efficient computational methods. My long-term research goal is to develop reliable mathematical and computational approaches for solving interdisciplinary scientific and engineering problems.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Research Projects</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Bayesian Shrinkage Regression with Missing Predictors</span>
+          <span class="item-date">2026 &ndash; Present</span>
+        </div>
+        <div class="item-meta">Volunteer Researcher | Faculty Supervisor: Dr. Jyotishka Datta, Virginia Tech</div>
+        <p>
+          Investigating Bayesian regression methods for proportional data with incomplete predictors. Implementing computational approaches for parameter estimation, uncertainty quantification, and predictor selection, with an emphasis on shrinkage, missing-data inference, and computational efficiency.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Geospatial Modeling of Broadband Inequality Across Virginia</span>
+          <span class="item-date">Fall 2025</span>
+        </div>
+        <div class="item-meta">Faculty Advisor: Dr. Christopher Franck, Virginia Tech</div>
+        <p>
+          Integrated broadband speed measurements and U.S. Census socioeconomic indicators across 2,187 Virginia census tracts. Compared multiple linear regression, Random Forest, and XGBoost to model nonlinear relationships and geographic variation in broadband performance.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Explainable Geometry-Aware Throughput Modeling in 5G Networks</span>
+          <span class="item-date">Fall 2025</span>
+        </div>
+        <div class="item-meta">Faculty Advisor: Dr. Leanna House, Virginia Tech</div>
+        <p>
+          Developed predictive models for aerial users using GPS-derived flight geometry, altitude, distance, antenna orientation, and signal measurements. Compared regression, Random Forest, and XGBoost; used SHAP and partial dependence analysis to interpret nonlinear relationships.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Statistical Modeling of Blackberry Polyphenol Variation</span>
+          <span class="item-date">Summer 2025</span>
+        </div>
+        <div class="item-meta">Faculty Supervisor: Dr. Jennifer Van Mullekom, Virginia Tech</div>
+        <p>
+          Applied two-way ANOVA and linear mixed-effects models to polyphenol and anthocyanin measurements across agricultural field sites. Evaluated cultivar-by-date interactions and accounted for experimental variability through reproducible statistical analysis.
+        </p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Research &amp; Professional Experience</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Statistical Consultant / Associate Collaborator</span>
+          <span class="item-date">May &ndash; Aug 2025</span>
+        </div>
+        <div class="item-meta">Statistical Applications and Innovations Group (SAIG), Virginia Tech</div>
+        <p>
+          Provided statistical consulting for interdisciplinary research in agriculture, behavioral science, and neuroscience. Applied regression, ANOVA, and mixed-effects models to experimental and longitudinal datasets. Developed reproducible analyses, visualizations, and research reports using R and JMP Pro.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Graduate Teaching Assistant</span>
+          <span class="item-date">Aug 2024 &ndash; Dec 2025</span>
+        </div>
+        <div class="item-meta">Department of Statistics, Virginia Tech</div>
+        <p>
+          Supported instruction in Statistical Methods (STAT 3006) and Data Analytics and Business Applications (STAT 3104), assisting more than 100 students per semester. Facilitated laboratory sessions and statistical computing activities in regression, experimental design, ANOVA, and multivariate analysis.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Data Analyst</span>
+          <span class="item-date">Mar 2019 &ndash; Sep 2020</span>
+        </div>
+        <div class="item-meta">B2IN EduTech, Bangladesh</div>
+        <p>
+          Analyzed student performance and engagement datasets using statistical reporting, SQL, and data visualization. Developed analytical reports to identify learning trends and support data-driven educational decisions.
+        </p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education &amp; Training</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Graduate Certificate in Applied Statistics</span>
+          <span class="item-date">Aug 2024 &ndash; Dec 2025</span>
+        </div>
+        <div class="item-meta">Virginia Tech | Blacksburg, Virginia, USA &bull; Advisor: Dr. Jyotishka Datta</div>
+        <p>
+          Relevant coursework: Probability and Distribution Theory, Statistical Inference, Linear Models Theory, Bayesian Statistics, Statistical Computing, Advanced Regression Analysis, Experimental Design.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Master of Science in Applied Mathematics</span>
+          <span class="item-date">Dec 2018</span>
+        </div>
+        <div class="item-meta">University of Dhaka | Dhaka, Bangladesh</div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Bachelor of Science in Mathematics</span>
+          <span class="item-date">Feb 2017</span>
+        </div>
+        <div class="item-meta">University of Dhaka | Dhaka, Bangladesh &bull; Thesis Supervisor: Dr. Md. Rajib Arefin</div>
+        <p>Undergraduate Thesis: <em>Making Dynamic Programming Accessible for Solving a Wide Range of Problems.</em></p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">CITI Research Training</span>
+          <span class="item-date">Virginia Tech</span>
+        </div>
+        <p>
+          Responsible Conduct of Research, Research Study Design, Social and Behavioral Research, Biomedical Research, Information Privacy and Security.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Programming &amp; Scientific Computing</h3>
+          <p>R, Python, MATLAB, SQL, JMP Pro, LaTeX, Excel</p>
+        </div>
+        <div class="skill-box">
+          <h3>Mathematical &amp; Statistical Methods</h3>
+          <p>Bayesian inference, MCMC, Gibbs sampling, shrinkage regression, statistical inference, linear &amp; generalized linear models, mixed-effects models, ANOVA, experimental design</p>
+        </div>
+        <div class="skill-box">
+          <h3>Statistical Learning</h3>
+          <p>Random Forest, XGBoost, predictive modeling, model validation, SHAP, partial dependence analysis</p>
+        </div>
+        <div class="skill-box">
+          <h3>Spatial &amp; Reproducible Research</h3>
+          <p>Spatial data integration, geographic intersection, GPS-derived feature analysis, R Markdown, ggplot2, tidyverse, R Shiny, GitHub</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Nigar (Mou) Sultana &bull; Blacksburg, Virginia
+  </footer>
+
+</body>
+</html>
